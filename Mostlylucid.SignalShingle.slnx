@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mostlylucid.SignalShingle.Demo/Mostlylucid.SignalShingle.Demo.csproj" />
+    <Project Path="src/Mostlylucid.SignalShingle/Mostlylucid.SignalShingle.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mostlylucid.SignalShingle.Tests/Mostlylucid.SignalShingle.Tests.csproj" />
+  </Folder>
+</Solution>
